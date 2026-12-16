@@ -1,6 +1,6 @@
 {
   "name": "wexample/symfony-design-system-effects",
-  "version": "3.0.27",
+  "version": "3.0.28",
   "type": "library",
   "license": "MIT",
   "description": "Effects of the wexample brand for the design system: generated avatars (wexies-2020) first",
@@ -22,7 +22,7 @@
   ],
   "require": {
     "php": ">=8.5",
-    "wexample/symfony-helpers": ">=19.3.0",
+    "wexample/symfony-helpers": ">=20.0.0",
     "wexample/symfony-design-system": ">=61.0.0"
   },
   "require-dev": {
