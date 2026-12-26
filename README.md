@@ -1,6 +1,6 @@
 # symfony-design-system-effects
 
-Version: 4.0.0
+Version: 4.0.1
 
 Effects of the wexample brand for the design system: generated avatars (wexies-2020) first
 
